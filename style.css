@@ -1,0 +1,161 @@
+/* RESET */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+
+body{
+    font-family:Arial, sans-serif;
+    background:#f4f4f4;
+    color:#222;
+    line-height:1.6;
+}
+
+/* CONTAINER */
+
+.container{
+    width:90%;
+    max-width:1100px;
+    margin:auto;
+}
+
+/* HEADER */
+
+header{
+    background:#222;
+    color:#fff;
+    padding:20px 0;
+}
+
+header h1{
+    text-align:center;
+    margin-bottom:10px;
+}
+
+/* NAVIGATION */
+
+.nav-links{
+    display:flex;
+    justify-content:center;
+    list-style:none;
+    gap:20px;
+}
+
+.nav-links a{
+    color:#fff;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.nav-links a:hover{
+    text-decoration:underline;
+}
+
+/* HERO */
+
+.hero{
+    background:#fff;
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h2{
+    font-size:2.5rem;
+    margin-bottom:15px;
+}
+
+/* BUTTON */
+
+.btn{
+    display:inline-block;
+    background:#222;
+    color:#fff;
+    padding:12px 20px;
+    text-decoration:none;
+    margin-top:15px;
+}
+
+.btn:hover{
+    background:#444;
+}
+
+/* SECTION */
+
+section{
+    padding:60px 0;
+}
+
+/* CARD GRID */
+
+.card-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+/* CARD */
+
+.card{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+}
+
+/* FORM */
+
+form{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+label{
+    display:block;
+    margin-bottom:8px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#222;
+    color:#fff;
+    text-align:center;
+    padding:20px 0;
+    margin-top:40px;
+}
+
+/* ACCESSIBILITY */
+
+a:focus,
+button:focus,
+input:focus,
+textarea:focus{
+    outline:3px solid blue;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .nav-links{
+        flex-direction:column;
+        align-items:center;
+    }
+
+}
